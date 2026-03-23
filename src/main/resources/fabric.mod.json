@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "leonsfurniture",
+	"version": "${version}",
+	"name": "Leon`s Furniture",
+	"description": "A Furniture Mod made by Leon.",
+	"authors": [
+		"Leon"
+	],
+	"contact": {
+		"homepage": "https://www.darklord29.com",
+		"sources": "https://github.com/TheRealDarklord29/Fabric-Furniture-Mod_1.21.11"
+	},
+	"license": "MIT",
+	"icon": "assets/leonsfurniture/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.leon.furniture.LeonsFurniture"
+		],
+		"fabric-datagen": [
+			"net.leon.furniture.LeonsFurnitureDataGenerator"
+		],
+        "client": [
+          "net.leon.furniture.FurnitureModClient"
+        ]
+	},
+	"mixins": [
+		"leonsfurniture.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
